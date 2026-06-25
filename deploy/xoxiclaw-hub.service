@@ -1,0 +1,26 @@
+[Unit]
+Description=XoxiClaw — XOXI Promotion Hub Gateway
+Documentation=https://xoxi.me
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Path where the prebuilt package was deployed (see deploy-to-vps.sh).
+WorkingDirectory=/opt/xoxiclaw
+# Loads ./.env automatically; the gateway also reads ~/.xoxiclaw/.env.
+ExecStart=/usr/bin/node --env-file-if-exists=.env xoxiclaw.mjs gateway run
+# Self-heal: restart on any exit (replaces the dev respawn wrapper).
+Restart=always
+RestartSec=3
+# Gateway state + secrets live under the service user's home (~/.xoxiclaw).
+User=xoxiclaw
+Group=xoxiclaw
+Environment=NODE_ENV=production
+LimitNOFILE=65536
+# Logs
+StandardOutput=append:/var/log/xoxiclaw/gateway.log
+StandardError=append:/var/log/xoxiclaw/gateway.log
+
+[Install]
+WantedBy=multi-user.target

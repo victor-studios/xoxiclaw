@@ -1,0 +1,1151 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-25T05:57:35.551Z",
+  "brand": {
+    "name": "XOXI",
+    "color": "hsl(210 100% 50%)",
+    "website": "https://xoxi.me",
+    "positioning": "Portfolio-first professional platform for verified talent, hiring, jobs, business profiles, articles, and built-in communication."
+  },
+  "overview": {
+    "launchStatus": "Mobile apps nearly ready",
+    "currentFocus": "Prepare promotion operations before launch",
+    "nextMilestone": "Finalize audiences, templates, contact sources, and launch campaigns",
+    "activeMarket": "To be confirmed",
+    "primaryGoal": "Create a central command center for XOXI outreach, analytics, and campaign execution"
+  },
+  "agents": [
+    {
+      "id": "agent-strategy",
+      "name": "Strategy Lead",
+      "role": "Audience planning and campaign sequencing",
+      "status": "active",
+      "focus": "Define first launch waves for users, businesses, institutions, and influencers",
+      "progress": 62,
+      "nextAction": "Confirm priority countries and audience order"
+    },
+    {
+      "id": "agent-copy",
+      "name": "Copy Studio",
+      "role": "Email, WhatsApp, and landing message drafting",
+      "status": "active",
+      "focus": "Create message variants around portfolios, verified experience, one-click apply, and AI hiring",
+      "progress": 48,
+      "nextAction": "Write first email and WhatsApp drafts for businesses"
+    },
+    {
+      "id": "agent-whatsapp",
+      "name": "WhatsApp Ops",
+      "role": "Template, opt-out, and delivery workflow management",
+      "status": "setup",
+      "focus": "Prepare WhatsApp templates and compliance-safe follow-up logic",
+      "progress": 31,
+      "nextAction": "Add approved WhatsApp template categories"
+    },
+    {
+      "id": "agent-email",
+      "name": "Email Ops",
+      "role": "Google Workspace campaign operations",
+      "status": "setup",
+      "focus": "Prepare official promotion mailbox outreach sequences",
+      "progress": 44,
+      "nextAction": "Confirm sending limits and signature"
+    },
+    {
+      "id": "agent-influencer",
+      "name": "Influencer Desk",
+      "role": "Creator and community outreach",
+      "status": "active",
+      "focus": "Build creator lists for students, job seekers, freelancers, and career communities",
+      "progress": 27,
+      "nextAction": "Import first influencer shortlist"
+    },
+    {
+      "id": "agent-analytics",
+      "name": "Analytics Desk",
+      "role": "Performance tracking and reporting",
+      "status": "active",
+      "focus": "Track contacts, sends, replies, conversions, campaign progress, and follow-ups",
+      "progress": 54,
+      "nextAction": "Define conversion events for promotion"
+    },
+    {
+      "id": "agent-research",
+      "name": "Research Desk",
+      "role": "Lead discovery, source validation, and contact enrichment",
+      "status": "active",
+      "focus": "Find businesses, users, communities, institutions, and influencer leads across web and social sources",
+      "progress": 38,
+      "nextAction": "Define first approved source list for business and influencer discovery"
+    },
+    {
+      "id": "agent-voice",
+      "name": "Voice Agent Desk",
+      "role": "Phone outreach and future AI calling agent preparation",
+      "status": "setup",
+      "focus": "Prepare call scripts, consent rules, call outcomes, and provider research",
+      "progress": 18,
+      "nextAction": "Research calling API providers, recording rules, and AI voice constraints"
+    }
+  ],
+  "channels": [
+    {
+      "id": "channel-whatsapp",
+      "name": "WhatsApp",
+      "type": "Primary",
+      "audience": "Businesses, users, institutions, influencers",
+      "status": "API available",
+      "priority": 1,
+      "useCase": "Direct campaign messages, follow-ups, verification-aware notifications, and warm outreach",
+      "needs": "Approved templates, opt-out handling, rate limits, delivery logs"
+    },
+    {
+      "id": "channel-email",
+      "name": "Email",
+      "type": "Primary",
+      "audience": "Businesses, institutions, users, influencers",
+      "status": "Google Workspace available",
+      "priority": 1,
+      "useCase": "Official promotion outreach, sequences, newsletters, and partnership proposals",
+      "needs": "Sending limits, unsubscribe handling, tracking, mailbox signature"
+    },
+    {
+      "id": "channel-phone",
+      "name": "Phone Call",
+      "type": "Primary",
+      "audience": "Businesses, institutions, high-value users, partners",
+      "status": "Research needed",
+      "priority": 2,
+      "useCase": "High-intent qualification, demos, verification partnerships, and business onboarding",
+      "needs": "Calling provider, call scripts, consent rules, outcome logging"
+    },
+    {
+      "id": "channel-ai-call",
+      "name": "AI Calling Agent",
+      "type": "Future",
+      "audience": "Qualified businesses and institutions",
+      "status": "Planned",
+      "priority": 3,
+      "useCase": "Automated calls that explain XOXI, qualify interest, answer basics, and create follow-up tasks",
+      "needs": "Voice provider research, compliance review, knowledge base, handoff rules"
+    },
+    {
+      "id": "channel-instagram",
+      "name": "Instagram",
+      "type": "Influencer social",
+      "audience": "Influencers and career creators",
+      "status": "Research needed",
+      "priority": 2,
+      "useCase": "Creator discovery, DM fallback, profile verification, and content partnership outreach",
+      "needs": "Discovery workflow, profile links, outreach rules, DM/manual fallback policy"
+    },
+    {
+      "id": "channel-tiktok",
+      "name": "TikTok",
+      "type": "Influencer social",
+      "audience": "Influencers and career creators",
+      "status": "Research needed",
+      "priority": 2,
+      "useCase": "Short-form career creator discovery and campaign brief outreach",
+      "needs": "Creator search process, profile scoring, outreach path"
+    },
+    {
+      "id": "channel-linkedin",
+      "name": "LinkedIn",
+      "type": "Professional social",
+      "audience": "Businesses, recruiters, institutions, influencers",
+      "status": "Research needed",
+      "priority": 2,
+      "useCase": "Professional lead discovery, recruiter outreach, founder/HR contact research",
+      "needs": "Search rules, profile storage, connection/message workflow"
+    },
+    {
+      "id": "channel-youtube",
+      "name": "YouTube",
+      "type": "Influencer social",
+      "audience": "Career creators and education channels",
+      "status": "Research needed",
+      "priority": 3,
+      "useCase": "Creator discovery, channel analysis, business email lookup, partnership outreach",
+      "needs": "Channel research, creator email capture, content fit scoring"
+    },
+    {
+      "id": "channel-facebook",
+      "name": "Facebook",
+      "type": "Social fallback",
+      "audience": "Communities, local businesses, influencers",
+      "status": "Research needed",
+      "priority": 3,
+      "useCase": "Group/community discovery and fallback contact path",
+      "needs": "Community research workflow, contact policy, group rules"
+    }
+  ],
+  "researchQueues": [
+    {
+      "id": "research-businesses",
+      "name": "Business lead research",
+      "audience": "Businesses, recruiters, HR teams",
+      "sources": [
+        "Google Maps",
+        "LinkedIn",
+        "company websites",
+        "job boards",
+        "business directories"
+      ],
+      "status": "Planned",
+      "target": 100,
+      "found": 2,
+      "qualified": 1,
+      "owner": "Research Desk",
+      "nextAction": "Define source rules and collect first verified business list"
+    },
+    {
+      "id": "research-users",
+      "name": "User and community research",
+      "audience": "Students, job seekers, freelancers, career communities",
+      "sources": [
+        "student communities",
+        "freelancer groups",
+        "career forums",
+        "WhatsApp communities",
+        "Facebook groups"
+      ],
+      "status": "Planned",
+      "target": 100,
+      "found": 1,
+      "qualified": 0,
+      "owner": "Research Desk",
+      "nextAction": "List first communities and moderator contact paths"
+    },
+    {
+      "id": "research-influencers",
+      "name": "Influencer social research",
+      "audience": "Instagram, TikTok, LinkedIn, YouTube, Facebook creators",
+      "sources": [
+        "Instagram",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "Facebook"
+      ],
+      "status": "Active",
+      "target": 50,
+      "found": 1,
+      "qualified": 0,
+      "owner": "Influencer Desk",
+      "nextAction": "Build creator scoring rules and import social profile links"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "contact-business-1",
+      "name": "Northstar Talent Studio",
+      "organization": "Northstar Talent Studio",
+      "category": "Business",
+      "segment": "Recruiting agency",
+      "location": "To confirm",
+      "email": "hello@northstar.example",
+      "whatsapp": "+10000000001",
+      "phone": "+10000000001",
+      "preferredChannels": [
+        "Email",
+        "WhatsApp",
+        "Phone Call"
+      ],
+      "fallbackChannels": [
+        "LinkedIn"
+      ],
+      "socialProfiles": {
+        "linkedin": "",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": ""
+      },
+      "researchStatus": "Needs source validation",
+      "lastTouchMethod": "",
+      "status": "new",
+      "stage": "Research",
+      "priority": "High",
+      "score": 86,
+      "owner": "Strategy Lead",
+      "tags": [
+        "jobs",
+        "candidate-analysis",
+        "business-profile"
+      ],
+      "source": "Manual seed",
+      "lastContacted": "",
+      "nextAction": "Verify decision maker and prepare business pitch",
+      "notes": "Strong fit for AI candidate scoring and candidate exports.",
+      "outreachStatus": "Delivered"
+    },
+    {
+      "id": "contact-business-2",
+      "name": "Campus Bridge Institute",
+      "organization": "Campus Bridge Institute",
+      "category": "Institution",
+      "segment": "College / training",
+      "location": "To confirm",
+      "email": "partnerships@campusbridge.example",
+      "whatsapp": "+10000000002",
+      "phone": "+10000000002",
+      "preferredChannels": [
+        "Email",
+        "Phone Call",
+        "WhatsApp"
+      ],
+      "fallbackChannels": [
+        "LinkedIn",
+        "Facebook"
+      ],
+      "socialProfiles": {
+        "linkedin": "",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": ""
+      },
+      "researchStatus": "Qualified seed",
+      "lastTouchMethod": "",
+      "status": "qualified",
+      "stage": "Message Ready",
+      "priority": "High",
+      "score": 91,
+      "owner": "Strategy Lead",
+      "tags": [
+        "verified-education",
+        "students",
+        "institution-profile"
+      ],
+      "source": "Manual seed",
+      "lastContacted": "",
+      "nextAction": "Send institution verification value proposition",
+      "notes": "Good fit for education verification and student portfolios.",
+      "outreachStatus": "Sent"
+    },
+    {
+      "id": "contact-user-1",
+      "name": "Student Career Community",
+      "organization": "Student Career Community",
+      "category": "Community",
+      "segment": "Students / job seekers",
+      "location": "To confirm",
+      "email": "admin@studentcareer.example",
+      "whatsapp": "+10000000003",
+      "phone": "",
+      "preferredChannels": [
+        "WhatsApp",
+        "Email"
+      ],
+      "fallbackChannels": [
+        "Facebook",
+        "Instagram"
+      ],
+      "socialProfiles": {
+        "linkedin": "",
+        "instagram": "",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": ""
+      },
+      "researchStatus": "Needs moderator research",
+      "lastTouchMethod": "",
+      "status": "new",
+      "stage": "Research",
+      "priority": "Medium",
+      "score": 74,
+      "owner": "Influencer Desk",
+      "tags": [
+        "users",
+        "portfolio",
+        "europass-cv"
+      ],
+      "source": "Manual seed",
+      "lastContacted": "",
+      "nextAction": "Find moderator and partnership rules",
+      "notes": "Audience likely values free portfolio hosting, CV import, and one-click apply.",
+      "outreachStatus": "Sent"
+    },
+    {
+      "id": "contact-influencer-1",
+      "name": "Career Creator Shortlist",
+      "organization": "Creator list",
+      "category": "Influencer",
+      "segment": "Career content",
+      "location": "To confirm",
+      "email": "creator@example.com",
+      "whatsapp": "+10000000004",
+      "phone": "",
+      "preferredChannels": [
+        "Instagram",
+        "TikTok",
+        "Email",
+        "WhatsApp"
+      ],
+      "fallbackChannels": [
+        "LinkedIn",
+        "YouTube",
+        "Facebook"
+      ],
+      "socialProfiles": {
+        "linkedin": "",
+        "instagram": "https://instagram.com/example",
+        "tiktok": "",
+        "youtube": "",
+        "facebook": ""
+      },
+      "researchStatus": "Needs real creator profiles",
+      "lastTouchMethod": "",
+      "status": "new",
+      "stage": "Research",
+      "priority": "High",
+      "score": 82,
+      "owner": "Influencer Desk",
+      "tags": [
+        "creator",
+        "job-seekers",
+        "portfolio"
+      ],
+      "source": "Manual seed",
+      "lastContacted": "",
+      "nextAction": "Add real creator profiles and platform links",
+      "notes": "Use for creator outreach once content brief is ready.",
+      "outreachStatus": "Replied"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "campaign-business-launch",
+      "name": "Business Launch Wave",
+      "audience": "Businesses and recruiters",
+      "channel": "Email + WhatsApp",
+      "status": "Planning",
+      "progress": 42,
+      "goal": "Convert businesses to create profiles and post first jobs",
+      "sent": 0,
+      "replies": 0,
+      "conversions": 0,
+      "startDate": "2026-06-24",
+      "nextSend": "2026-06-26",
+      "owner": "Email Ops",
+      "templateId": "template-business-email",
+      "messageAngle": "AI-ranked applicants, public business profile, built-in applications, candidate export",
+      "tasks": [
+        "Confirm contact source",
+        "Approve email copy",
+        "Add Google Workspace sending limits"
+      ]
+    },
+    {
+      "id": "campaign-user-portfolio",
+      "name": "User Portfolio Launch",
+      "audience": "Students, job seekers, freelancers",
+      "channel": "Influencer + WhatsApp",
+      "status": "Drafting",
+      "progress": 36,
+      "goal": "Drive users to create XOXI portfolios before app promotion",
+      "sent": 0,
+      "replies": 0,
+      "conversions": 0,
+      "startDate": "2026-06-28",
+      "nextSend": "2026-06-29",
+      "owner": "Influencer Desk",
+      "templateId": "template-user-whatsapp",
+      "messageAngle": "Free public portfolio, AI profile creation, Europass CV, one-click apply",
+      "tasks": [
+        "Choose creator brief",
+        "Finalize WhatsApp template",
+        "Prepare tracking link"
+      ]
+    },
+    {
+      "id": "campaign-institution-verification",
+      "name": "Institution Verification Wave",
+      "audience": "Schools, colleges, universities, training institutes",
+      "channel": "Email",
+      "status": "Research",
+      "progress": 24,
+      "goal": "Onboard institutions that can verify education and courses",
+      "sent": 0,
+      "replies": 0,
+      "conversions": 0,
+      "startDate": "2026-07-02",
+      "nextSend": "2026-07-03",
+      "owner": "Strategy Lead",
+      "templateId": "template-institution-email",
+      "messageAngle": "Official institution profile and trusted verification for students and alumni",
+      "tasks": [
+        "Build institution list",
+        "Create case study angle",
+        "Confirm verification workflow copy"
+      ]
+    },
+    {
+      "id": "campaign-influencer-social-discovery",
+      "name": "Influencer Social Discovery",
+      "audience": "Career, education, freelancing, and job-search creators",
+      "channel": "Instagram + TikTok + LinkedIn + YouTube + Facebook",
+      "status": "Research",
+      "progress": 18,
+      "goal": "Find and qualify creators who can introduce XOXI to students, job seekers, freelancers, and businesses",
+      "sent": 0,
+      "replies": 0,
+      "conversions": 0,
+      "startDate": "2026-07-05",
+      "nextSend": "2026-07-06",
+      "owner": "Influencer Desk",
+      "templateId": "template-influencer-social-dm",
+      "messageAngle": "Free portfolio creation, verified professional identity, AI profile creation, and one-click apply",
+      "tasks": [
+        "Define creator scoring",
+        "Collect first social handles",
+        "Create DM and email fallback copy"
+      ]
+    },
+    {
+      "id": "campaign-phone-qualification",
+      "name": "Business Phone Qualification",
+      "audience": "High-fit businesses and institutions",
+      "channel": "Phone Call + Email + WhatsApp",
+      "status": "Planning",
+      "progress": 12,
+      "goal": "Prepare a call workflow for businesses that need direct explanation before onboarding",
+      "sent": 0,
+      "replies": 0,
+      "conversions": 0,
+      "startDate": "2026-07-08",
+      "nextSend": "2026-07-09",
+      "owner": "Voice Agent Desk",
+      "templateId": "template-business-call-script",
+      "messageAngle": "Quick qualification call, demo invitation, and follow-up through official email or WhatsApp",
+      "tasks": [
+        "Research calling API",
+        "Create call outcomes",
+        "Prepare handoff rules"
+      ]
+    },
+    {
+      "id": "8bac5484-7127-4083-bc67-0cd54b214bb6",
+      "name": "Automated Users Outreach",
+      "status": "Paused",
+      "templateId": "template-business-email",
+      "sent": 0,
+      "replies": 0,
+      "audience": [
+        "User"
+      ]
+    },
+    {
+      "id": "0ae83c0d-902e-4cd0-970b-253e00fa8aca",
+      "name": "Automated Institutions Outreach",
+      "status": "Paused",
+      "templateId": "template-business-email",
+      "sent": 0,
+      "replies": 0,
+      "audience": [
+        "Institution"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "template-business-email",
+      "name": "Business outreach email",
+      "type": "Email",
+      "audience": "Business",
+      "status": "Needs Approval",
+      "subject": "Find stronger candidates with XOXI portfolios and AI ranking",
+      "body": "Hi {{first_name}},\n\nXOXI helps businesses create a public profile, post jobs, receive one-click applications, and review candidates with AI match scoring. Applicants apply through their XOXI portfolio, so you can review verified experience, projects, education, and articles in one place.\n\nWould you like early access for your hiring team?",
+      "variables": [
+        "first_name",
+        "company_name",
+        "xoxi_link"
+      ],
+      "updatedAt": "2026-06-20T00:00:00.000Z"
+    },
+    {
+      "id": "template-user-whatsapp",
+      "name": "User portfolio WhatsApp",
+      "type": "WhatsApp",
+      "audience": "User",
+      "status": "Draft",
+      "subject": "",
+      "body": "Hi {{first_name}}, XOXI lets you create a public professional portfolio with free hosting, AI profile help, CV upload, themes, verified experience, and one-click job apply. Create yours here: {{xoxi_link}}",
+      "variables": [
+        "first_name",
+        "xoxi_link"
+      ],
+      "updatedAt": "2026-06-20T00:00:00.000Z"
+    },
+    {
+      "id": "template-institution-email",
+      "name": "Institution verification email",
+      "type": "Email",
+      "audience": "Institution",
+      "status": "Draft",
+      "subject": "Give students verified education profiles on XOXI",
+      "body": "Hi {{first_name}},\n\nXOXI gives institutions an official profile and lets students connect education history to the original source. Your team can verify courses, programs, and education records so students and alumni show trusted credentials on public portfolios.\n\nCan we share the early institution flow with you?",
+      "variables": [
+        "first_name",
+        "institution_name",
+        "xoxi_link"
+      ],
+      "updatedAt": "2026-06-20T00:00:00.000Z"
+    },
+    {
+      "id": "template-influencer-social-dm",
+      "name": "Influencer social DM",
+      "type": "Social DM",
+      "audience": "Influencer",
+      "status": "Draft",
+      "subject": "",
+      "body": "Hi {{first_name}}, I am reaching out from XOXI. XOXI helps people create a professional portfolio with free hosting, AI profile help, verified experience, Europass CV download, and one-click job apply. Your audience seems strongly aligned with students, job seekers, freelancers, and career growth. Can we share an early creator brief?",
+      "variables": [
+        "first_name",
+        "platform",
+        "creator_handle",
+        "xoxi_link"
+      ],
+      "updatedAt": "2026-06-20T00:00:00.000Z"
+    },
+    {
+      "id": "template-business-call-script",
+      "name": "Business qualification call script",
+      "type": "Phone Script",
+      "audience": "Business",
+      "status": "Draft",
+      "subject": "Call opening",
+      "body": "Opening: Hi {{first_name}}, this is the XOXI promotion team. XOXI helps businesses create a public profile, post jobs, receive one-click applications from portfolio-backed candidates, and use AI to rank applicants. I wanted to quickly check whether your team hires interns, employees, freelancers, or project talent.\n\nQualify: Are you currently hiring or planning to hire soon? Do you receive many applications? Would AI-ranked applicants and portfolio-based applications save time for your team?\n\nClose: If useful, I can send the early access link and a short explanation by email or WhatsApp.",
+      "variables": [
+        "first_name",
+        "company_name",
+        "xoxi_link"
+      ],
+      "updatedAt": "2026-06-20T00:00:00.000Z"
+    }
+  ],
+  "content": [
+    {
+      "id": "content-launch-1",
+      "title": "Why a portfolio should replace repeated CV uploads",
+      "type": "Article",
+      "audience": "Users",
+      "channel": "XOXI Articles",
+      "status": "Draft",
+      "dueDate": "2026-06-25",
+      "owner": "Copy Studio",
+      "angle": "One professional profile, public portfolio, one-click apply",
+      "notes": "Use simple career growth language."
+    },
+    {
+      "id": "content-launch-2",
+      "title": "Hiring with AI-ranked XOXI applicants",
+      "type": "Email asset",
+      "audience": "Businesses",
+      "channel": "Email",
+      "status": "Review",
+      "dueDate": "2026-06-24",
+      "owner": "Copy Studio",
+      "angle": "Score, review, sort, and export candidates",
+      "notes": "Keep the message practical for HR teams."
+    },
+    {
+      "id": "content-launch-3",
+      "title": "Creator brief for free portfolio launch",
+      "type": "Influencer brief",
+      "audience": "Influencers",
+      "channel": "Creator outreach",
+      "status": "Planned",
+      "dueDate": "2026-06-27",
+      "owner": "Influencer Desk",
+      "angle": "Show users creating a portfolio from CV or AI prompt",
+      "notes": "Need short video hook and CTA."
+    }
+  ],
+  "automations": [
+    {
+      "id": "automation-email-followup",
+      "name": "Email follow-up sequence",
+      "trigger": "No reply after 3 days",
+      "channel": "Google Workspace",
+      "status": "Paused",
+      "health": "Needs sending limit",
+      "lastRun": "",
+      "nextRun": "2026-06-27",
+      "steps": [
+        "Initial email",
+        "Value proof follow-up",
+        "Final check-in"
+      ]
+    },
+    {
+      "id": "automation-whatsapp-nudge",
+      "name": "WhatsApp reply nudge",
+      "trigger": "Qualified contact, no reply after 24 hours",
+      "channel": "WhatsApp API",
+      "status": "Paused",
+      "health": "Needs approved templates",
+      "lastRun": "",
+      "nextRun": "2026-06-28",
+      "steps": [
+        "Send approved template",
+        "Log delivery",
+        "Create follow-up task"
+      ]
+    },
+    {
+      "id": "automation-task-aging",
+      "name": "Overdue task escalation",
+      "trigger": "Task overdue by 1 day",
+      "channel": "Internal",
+      "status": "Active",
+      "health": "Ready",
+      "lastRun": "2026-06-20",
+      "nextRun": "2026-06-21",
+      "steps": [
+        "Flag overdue task",
+        "Raise priority",
+        "Add audit note"
+      ]
+    },
+    {
+      "id": "automation-call-followup",
+      "name": "Call outcome follow-up",
+      "trigger": "Phone call completed or missed",
+      "channel": "Phone Call + Email + WhatsApp",
+      "status": "Paused",
+      "health": "Needs calling provider",
+      "lastRun": "",
+      "nextRun": "2026-07-09",
+      "steps": [
+        "Log call outcome",
+        "Send promised email or WhatsApp follow-up",
+        "Create demo or retry task"
+      ]
+    },
+    {
+      "id": "automation-social-fallback",
+      "name": "Influencer social fallback",
+      "trigger": "Influencer has no reachable email or WhatsApp",
+      "channel": "Instagram + TikTok + LinkedIn + YouTube + Facebook",
+      "status": "Paused",
+      "health": "Needs platform rules",
+      "lastRun": "",
+      "nextRun": "2026-07-06",
+      "steps": [
+        "Find available social profiles",
+        "Choose best platform",
+        "Create manual outreach task"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "Confirm first launch country and city focus",
+      "area": "Strategy",
+      "owner": "Strategy Lead",
+      "status": "Open",
+      "priority": "High",
+      "dueDate": "2026-06-22",
+      "linkedTo": "All campaigns"
+    },
+    {
+      "id": "task-2",
+      "title": "Define unsubscribe and WhatsApp opt-out rules",
+      "area": "Compliance",
+      "owner": "WhatsApp Ops",
+      "status": "Open",
+      "priority": "High",
+      "dueDate": "2026-06-23",
+      "linkedTo": "WhatsApp API"
+    },
+    {
+      "id": "task-3",
+      "title": "Write first business email sequence",
+      "area": "Copy",
+      "owner": "Copy Studio",
+      "status": "In Progress",
+      "priority": "High",
+      "dueDate": "2026-06-24",
+      "linkedTo": "Business Launch Wave"
+    },
+    {
+      "id": "task-4",
+      "title": "Collect first 100 business contacts",
+      "area": "Contacts",
+      "owner": "Strategy Lead",
+      "status": "Open",
+      "priority": "Medium",
+      "dueDate": "2026-06-26",
+      "linkedTo": "Business Launch Wave"
+    },
+    {
+      "id": "task-5",
+      "title": "Research calling API providers and AI voice options",
+      "area": "Voice",
+      "owner": "Voice Agent Desk",
+      "status": "Open",
+      "priority": "High",
+      "dueDate": "2026-06-27",
+      "linkedTo": "Business Phone Qualification"
+    },
+    {
+      "id": "task-6",
+      "title": "Define influencer social discovery and fallback rules",
+      "area": "Research",
+      "owner": "Influencer Desk",
+      "status": "Open",
+      "priority": "High",
+      "dueDate": "2026-06-27",
+      "linkedTo": "Influencer Social Discovery"
+    },
+    {
+      "id": "task-7",
+      "title": "Create required contact fields for phone and social profiles",
+      "area": "Contacts",
+      "owner": "Research Desk",
+      "status": "In Progress",
+      "priority": "Medium",
+      "dueDate": "2026-06-25",
+      "linkedTo": "Contact database"
+    }
+  ],
+  "settings": {
+    "googleWorkspace": {
+      "status": "Connected conceptually",
+      "promotionEmail": "To be confirmed",
+      "dailyLimit": "",
+      "signature": "XOXI Promotion Team"
+    },
+    "whatsappApi": {
+      "status": "Available",
+      "businessNumber": "To be confirmed",
+      "provider": "To be confir",
+      "templateNamespace": "To be confirmed"
+    },
+    "voiceAgent": {
+      "status": "Planned",
+      "provider": "To be researched",
+      "businessNumber": "To be confirmed",
+      "recordingPolicy": "To be confirmed",
+      "handoffRule": "Human admin review before any live AI calls"
+    },
+    "socialDiscovery": {
+      "status": "Research needed",
+      "platforms": [
+        "Instagram",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "Facebook"
+      ],
+      "defaultFallbackOrder": [
+        "Email",
+        "WhatsApp",
+        "Instagram",
+        "TikTok",
+        "LinkedIn",
+        "YouTube",
+        "Facebook"
+      ],
+      "notes": "Used mainly for influencer discovery and fallback when email or WhatsApp is unavailable."
+    },
+    "tracking": {
+      "baseUrl": "https://xoxi.me",
+      "utmSource": "xoxi-promotion",
+      "conversionEvents": [
+        "portfolio_created",
+        "business_profile_created",
+        "job_posted",
+        "app_installed"
+      ]
+    },
+    "aiConfig": {
+      "mainAiProvider": "claude"
+    }
+  },
+  "auditLog": [
+    {
+      "id": "ecaea2e5-6884-4964-8ce3-21e3b14ad538",
+      "at": "2026-06-25T05:57:35.551Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "b7eea144-22ae-441e-ac04-182be28a5b87",
+      "at": "2026-06-24T12:47:44.110Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "48e33fd7-545e-47b0-b717-370beb0170bc",
+      "at": "2026-06-24T11:54:15.792Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "b2c36d20-dac0-4fd6-a729-a64ab151d5a3",
+      "at": "2026-06-24T11:35:39.630Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "a1e5b813-9cc2-4cd7-860f-b08dc706cba6",
+      "at": "2026-06-24T11:30:16.733Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "99da76b7-e084-4446-8db7-f589d6ad4037",
+      "at": "2026-06-24T10:51:01.964Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Edited template"
+    },
+    {
+      "id": "e97d513b-daa6-4fa6-a9d3-f11770b58a07",
+      "at": "2026-06-24T07:35:47.004Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "04138f55-e8a0-492e-9a3f-838f1e986393",
+      "at": "2026-06-24T07:25:43.498Z",
+      "actor": "admin@xoxi.me",
+      "action": "ai_command_executed",
+      "detail": "AI Copilot Command Executed"
+    },
+    {
+      "id": "0fc9c5a7-7fed-42fd-b1f8-96eedcd2954f",
+      "at": "2026-06-23T03:33:13.377Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to claude."
+    },
+    {
+      "id": "ecc50d58-4c98-40b7-8716-1893582bb262",
+      "at": "2026-06-22T18:53:22.410Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "3d6c3c7d-d6e0-4f24-ad60-941b2987e906",
+      "at": "2026-06-22T18:47:45.660Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to openai."
+    },
+    {
+      "id": "4ece5d9f-4b81-4eb7-bebb-6e6a84bb91bb",
+      "at": "2026-06-22T18:47:24.755Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to claude."
+    },
+    {
+      "id": "d6757b28-6fa3-46a2-9aea-e339c04d5f95",
+      "at": "2026-06-22T18:47:23.032Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to claude."
+    },
+    {
+      "id": "be196998-3a62-4667-b740-cf1b01c63700",
+      "at": "2026-06-22T18:47:16.478Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "73ece1e8-7e15-41ca-a37a-dd8e8391dd48",
+      "at": "2026-06-22T18:40:38.915Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to openai."
+    },
+    {
+      "id": "b47b860c-6d8a-4d42-ae27-4d93e73938c5",
+      "at": "2026-06-22T18:26:47.630Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "10492d5c-6057-4b24-a264-621cbc99e5d7",
+      "at": "2026-06-22T18:26:25.903Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to claude."
+    },
+    {
+      "id": "e79a0ea7-c4f4-4546-99d2-18409ab39c8d",
+      "at": "2026-06-22T18:26:23.827Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to openai."
+    },
+    {
+      "id": "bab3ee6a-52bf-46e6-bd8c-87f5f17a8092",
+      "at": "2026-06-22T18:26:22.509Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "10933d7b-aeea-4e0b-9487-d2898dc59111",
+      "at": "2026-06-22T18:26:19.960Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to claude."
+    },
+    {
+      "id": "50d6c2a8-9e55-4475-9173-6c1ce7910508",
+      "at": "2026-06-22T18:26:18.797Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "61941daa-8278-4c4f-9236-48cdb0fbe200",
+      "at": "2026-06-22T18:25:16.611Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to openai."
+    },
+    {
+      "id": "2f072452-0ad5-40e2-899f-7e1acebc75c0",
+      "at": "2026-06-22T18:24:55.812Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "b1706b64-3fc6-4b91-a15f-7b16953d5224",
+      "at": "2026-06-22T18:23:48.261Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to openai."
+    },
+    {
+      "id": "ddabcf60-3b00-47e7-aa1c-dc2f96becd06",
+      "at": "2026-06-22T18:23:35.745Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "c9b19003-6e6b-470f-8779-46065744aa1d",
+      "at": "2026-06-22T18:22:56.638Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to openai."
+    },
+    {
+      "id": "a603f5ed-6d0d-4e50-a9c6-188ab92cf477",
+      "at": "2026-06-22T18:22:34.013Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "363cdb9b-222a-4f46-9668-85aacf2c6343",
+      "at": "2026-06-22T18:21:57.280Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "43da83c9-ca8c-4dc6-a313-c9a4ac8cbb9d",
+      "at": "2026-06-22T18:21:40.625Z",
+      "actor": "admin@xoxi.me",
+      "action": "settings_updated",
+      "detail": "Main AI switched to gemini."
+    },
+    {
+      "id": "e67ca2f0-15db-4817-8b62-e963c34672e3",
+      "at": "2026-06-22T16:16:59.582Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Edited template"
+    },
+    {
+      "id": "f60fda8b-a6e6-45ef-bfab-fe1966abf752",
+      "at": "2026-06-22T06:48:24.387Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Assigned template to Users stream"
+    },
+    {
+      "id": "950a5eab-11eb-4d7b-8ca9-8aed4f47700e",
+      "at": "2026-06-22T06:48:23.226Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Assigned template to Users stream"
+    },
+    {
+      "id": "9be8c9f9-a754-4cbe-bf7c-46eabb3ca6bf",
+      "at": "2026-06-22T06:44:50.222Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Toggled AI outreach for Users"
+    },
+    {
+      "id": "d1cbcb8b-63b7-404f-b1fb-83715b9634da",
+      "at": "2026-06-22T06:39:22.619Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Created campaign & assigned template to Institutions"
+    },
+    {
+      "id": "a9b9d47d-0964-4b39-89c1-f26b55a6fab7",
+      "at": "2026-06-22T06:39:01.320Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Toggled AI outreach for Users"
+    },
+    {
+      "id": "ef7419f1-7788-4ade-a6e5-e06fd25dba80",
+      "at": "2026-06-22T06:39:00.170Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Created campaign & assigned template to Users"
+    },
+    {
+      "id": "dbbc5b06-7997-4cc1-ad08-ef43fe38fdee",
+      "at": "2026-06-22T06:38:54.758Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Approved outreach template"
+    },
+    {
+      "id": "08668a4e-5783-495c-a5e7-6a3007ef8c7a",
+      "at": "2026-06-22T06:37:53.183Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Updated config"
+    },
+    {
+      "id": "15e0e1c3-3167-4ad2-97b4-266eec84d5ec",
+      "at": "2026-06-20T08:55:00.787Z",
+      "actor": "admin@xoxi.me",
+      "action": "state_updated",
+      "detail": "Saved current promotion state"
+    },
+    {
+      "id": "audit-seed",
+      "at": "2026-06-20T00:00:00.000Z",
+      "actor": "system",
+      "action": "seed_created",
+      "detail": "Initial XOXI promotion command data created"
+    }
+  ]
+}
